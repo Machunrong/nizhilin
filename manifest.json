@@ -1,0 +1,10 @@
+{
+  "name": "文字互动幻境 · 逆鳞",
+  "short_name": "逆鳞",
+  "description": "沉浸式文字互动故事",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#000000",
+  "orientation": "portrait"
+}
