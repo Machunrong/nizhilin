@@ -13,6 +13,7 @@
 html, body { height:100%; background:#000; color:#0f0; font-family:'PingFang SC','Microsoft YaHei',sans-serif; overflow:hidden; }
 .page { display:flex; flex-direction:column; height:100vh; background:#000; overflow:hidden; }
 .page.hidden { display:none; }
+.hidden { display:none!important; }
 
 /* Home */
 .home { align-items:center; justify-content:center; padding:40rpx; }
@@ -496,6 +497,7 @@ NZ.showSavePanel = function(mode) {
 
 NZ.hideSavePanel = function() {
   document.getElementById('save-overlay').classList.add('hidden')
+  document.getElementById('save-overlay').style.display = 'none'
 }
 
 function handleSaveSlot(slot) {
